@@ -1,11 +1,11 @@
-#Agenda
+# Agenda
 
 - Welcome and introductions
 - Course timetable
 - Course tools
 - Presenting application ideas
 - Teaming
-##2 goals: 
+## 2 goals: 
 - When you leave to session you have team and idea
 - Team has first steps agreed and short plan (team agreement)
 

@@ -1,1 +1,2 @@
-r
+* [Personal report template](https://github.com/Jyvaskyla-Mobile-team/JYU-Mobile-edu-23-1/blob/main/workshop4/henkilökohtainen%20raporttipohja.pdf)
+* [Team report template](https://github.com/Jyvaskyla-Mobile-team/JYU-Mobile-edu-23-1/blob/main/workshop4/Tiimin_Projektiraportti.pdf)
